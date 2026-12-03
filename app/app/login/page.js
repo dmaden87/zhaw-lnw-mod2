@@ -1,4 +1,5 @@
 import { IconMountain } from '@tabler/icons-react';
+import { Mountains } from '../../components/Shell';
 
 export const metadata = { title: 'Anmeldung – Briefing-Bot (Demo)' };
 
@@ -12,6 +13,7 @@ export default async function Login({ searchParams }) {
   };
   return (
     <main className="login">
+      <Mountains />
       <div className="login-card">
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 22 }}>
           <span className="logo" style={{ background: 'var(--navy)', color: '#fff' }}><IconMountain size={19} stroke={1.8} aria-hidden="true" /></span>

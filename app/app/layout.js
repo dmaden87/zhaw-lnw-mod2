@@ -1,4 +1,5 @@
 import { Analytics } from '@vercel/analytics/next';
+import '@fontsource-variable/inter';
 import './globals.css';
 
 export const metadata = {
