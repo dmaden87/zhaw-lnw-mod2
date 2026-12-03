@@ -1,6 +1,6 @@
 # Zielbild Betrieb: vom PoC zur produktiven Lösung
 
-**Stand:** 20.11.2026 · **Verantwortlich:** Deniz (Architektur), Peri (Governance), JJ (Fachlichkeit) · **Status:** Entwurf für Präsentation und Pilotantrag
+**Stand:** 03.12.2026 · **Verantwortlich:** Deniz (Architektur), Peri (Governance), JJ (Fachlichkeit) · **Status:** Entwurf für Präsentation und Pilotantrag
 
 Der PoC (Web-App auf Vercel mit 60 fiktiven Dokumenten) macht den Nutzen greifbar. Dieses Dokument spielt durch, wie der Briefing-Bot im echten Betrieb der Gletscherbank aussehen würde: Einbettung in die bestehende IT, Anbindung der Quellen, Berechtigungen, Cloud, Betrieb und Governance.
 
@@ -161,7 +161,7 @@ Unsere Empfehlung: **EU/EFTA genügt** für den Briefing-Bot. Er verarbeitet nur
 | Phase | Zeitraum | Inhalt |
 | --- | --- | --- |
 | **PoC** | Nov. 2026 | Web-App mit fiktiven Daten, Nutzen und Qualitätsmessung belegt (dieses Projekt); Fachtest: 97 % korrekt, 100 % richtige Quelle |
-| **Vorbereitung** | Dez. 2026 | DSFA (15.12.), Berechtigungs-Audit SharePoint als Gate 1 (18.12.), Wissens-Owner der Pilot-Dokumente bestätigt, Entscheid Datenresidenz, Azure-Grundaufbau, Entra-App, Index für 3 Sites |
+| **Vorbereitung** | Dez. 2026 | DSFA (15.12.), Berechtigungs-Audit SharePoint als Gate 1 (18.12.), Wissens-Owner der Pilot-Dokumente bestätigt, Nullmessung der KPIs, Entscheid Datenresidenz, Azure-Grundaufbau, Entra-App, Index für 3 Sites |
 | **Pilot** | ab 11.01.2027 (Fragen-Modus), ab 01.02.2027 (Begleitmodus) | 25 Personen aus PayOps und Kundenservice; Teams-Seitenleiste; Briefing-Bot und Copilot-Agent beantworten dieselben 30 Fachfragen, gemessen an denselben Muss-Anforderungen und KPIs |
 | **Go/No-Go** | Ende März 2027 | KPI-Review (MP-05, E5): Korrektheit, Nutzung, Zeitersparnis, Sackgassen, Vorfälle; Wahl der Variante (Briefing-Bot oder Copilot-Agent) |
 | **Rollout** | ab Q2 2027 | ca. 400 Mitarbeitende, weitere Quellen (Confluence), Windows-App |
@@ -172,9 +172,9 @@ Unsere Empfehlung: **EU/EFTA genügt** für den Briefing-Bot. Er verarbeitet nur
 Diese vier Entscheide beantragt das Projektteam in der Präsentation (Kapitel 6):
 
 1. **Pilot freigeben:** 25 Personen ab 11.01.2027, ≈ CHF 41'000 (Alternativen: verschieben, ablehnen).
-2. **Lösung:** Briefing-Bot und Microsoft 365 Copilot im Pilot an denselben Muss-Anforderungen messen, statt jetzt festzulegen (Alternativen: nur Copilot, nur Briefing-Bot).
+2. **Lösung:** Briefing-Bot und einen Copilot-Agent (Microsoft 365 Copilot mit unseren Regeln) im Pilot an denselben Muss-Anforderungen messen, statt jetzt festzulegen (Alternativen: nur Copilot, nur Briefing-Bot).
 3. **Datenresidenz des Sprachmodells:** EU/EFTA genügt für interne Dokumente (Alternative: zwingend Schweiz).
-4. **Voraussetzungen:** DSFA, Berechtigungs-Audit und bestätigte Wissens-Owner vor dem Start (Gate 1) (Alternative: parallel zum Pilot).
+4. **Wissens-Owner:** Owner der Pilot-Dokumente benennen und ihnen Zeit für die Pflege freigeben (Alternative: Pflege nebenbei, ohne benannte Owner). Grund: Der Bot ist so gut wie die Dokumente (Kernerkenntnis 3). DSFA und Berechtigungs-Audit sind Pflicht und im Fahrplan vor dem Start eingeplant (Gate 1).
 
 Weitere Punkte, die im Rahmen der Vorbereitung zu klären sind:
 - **Scope der Quellen im Pilot:** 3 SharePoint-Sites Zahlungsverkehr, Compliance und IT Payments; Kundendaten ausgeschlossen.

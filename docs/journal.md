@@ -4,6 +4,12 @@ Chronologie der wichtigsten Arbeiten und Entscheide. Neueste Einträge oben.
 
 Erarbeitet mit Unterstützung von Claude (Anthropic), Modell Claude Opus 5.5 – siehe [Deklaration KI-Einsatz](ki-einsatz.md).
 
+## 03.12.2026
+
+| Wann | Was | Warum |
+| --- | --- | --- |
+| Abend | Review der Präsentation vor dem LNW: Widersprüche bereinigt (Lisa in drei Minuten vorbereitet, Bruno «entscheidet blind oder vertagt», Copilot-Agent statt «M365 Copilot» im Pilot, Kanal nach aussen statt «Übermittlung an Dritte»); PoC «Qualität belegt» statt «Nutzen belegt» mit Ziel-Check auf dem Fahrplan; Nettowert 12'500 Std. statt 14'400 (brutto); Herleitung der Kosten auf dem Business Case; Entscheid 4 neu «Wissens-Owner benennen und Zeit freigeben», DSFA und Audit bleiben Pflicht vor dem Pilot | Jede Zahl und jede Aussage im Vortrag muss sich herleiten lassen; der Antrag folgt aus Kernerkenntnis 3 |
+
 ## 20.11.2026
 
 | Wann | Was | Warum |

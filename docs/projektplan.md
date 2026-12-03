@@ -84,4 +84,4 @@ Wir arbeiten asynchron über GitHub und treffen uns einmal pro Woche kurz.
 - **Board:** GitHub Project mit den Tasks aus der Task-Liste; jede Person pflegt ihre Karten.
 - **Ablage:** Alles Präsentationsrelevante liegt im Repository, damit wir in Präsentation und Diskussion darauf verweisen können.
 
-**Nach dem LNW (Teil der Projektskizze):** Pilot mit 25 Personen ab 11.01.2027, Briefing-Bot und Microsoft 365 Copilot an denselben Muss-Anforderungen gemessen; Begleitmodus ab 01.02.2027; Go/No-Go mit Wahl der Variante am KPI-Review Ende März 2027 (MP-05). Danach V1 mit persönlichen Quellen, Zugang über die Teams-Seitenleiste und eine Windows-App; Option: Lösung als Produkt für weitere Banken.
+**Nach dem LNW (Teil der Projektskizze):** Pilot mit 25 Personen ab 11.01.2027, Briefing-Bot und ein Copilot-Agent an denselben Muss-Anforderungen gemessen; Begleitmodus ab 01.02.2027; Go/No-Go mit Wahl der Variante am KPI-Review Ende März 2027 (MP-05). Danach V1 mit persönlichen Quellen, Zugang über die Teams-Seitenleiste und eine Windows-App; Option: Lösung als Produkt für weitere Banken.

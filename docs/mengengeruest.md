@@ -1,6 +1,6 @@
 # Mengengerüst und Business Case
 
-Stand 20.11.2026. Alle Werte sind **fiktiv** und dienen dazu, den Nutzen des Briefing-Bots für die Gletscherbank nachvollziehbar zu beziffern. Die Präsentation (Kapitel 1 und 3) und der AI Canvas (Felder 7 und 12) verwenden diese Zahlen.
+Stand 03.12.2026. Alle Werte sind **fiktiv** und dienen dazu, den Nutzen des Briefing-Bots für die Gletscherbank nachvollziehbar zu beziffern. Die Präsentation (Kapitel 1 und 3) und der AI Canvas (Felder 7 und 12) verwenden diese Zahlen.
 
 ## 1. Drei Probleme rund um ein Meeting
 
@@ -49,7 +49,22 @@ Vorsichtig gerechnet: Nur **25 % des Potenzials** werden wirksam, also 5'250 Std
 | --- | --- | --- | --- | --- |
 | Investition (Pilot CHF 41'000, Betrieb CHF 52'500 p. a.) | 93'500 | 52'500 | 52'500 | 198'500 |
 | Wert der freigesetzten Zeit | 393'750 | 525'000 | 525'000 | 1'443'750 |
-| **Nettowert** | | | | **≈ CHF 1,25 Mio.** (≈ 14'400 Std.) |
+| **Nettowert** | | | | **≈ CHF 1,25 Mio.** (≈ 12'500 Std. netto) |
+
+Die freigesetzte Zeit über drei Jahre beträgt brutto ≈ 14'400 Std. (3'937,5 + 5'250 + 5'250); nach Abzug der Kosten bleiben netto ≈ 12'500 Std. (CHF 1'245'250 ÷ CHF 100).
+
+**Herleitung der Kosten (fiktiv, Variante Briefing-Bot):**
+
+| Pilot 2027, einmalig | CHF | Betrieb pro Jahr ab Rollout | CHF |
+| --- | ---: | --- | ---: |
+| Teams-App, Anmeldung (SSO) | 18'000 | Betrieb, Support (0,15 Stellen) | 22'500 |
+| Projektleitung, Change | 10'000 | Sprachmodell, Hosting, Index | 15'000 |
+| DSFA, Berechtigungs-Audit | 8'000 | Pflege Inhalte (0,1 Stellen) | 15'000 |
+| Sprachmodell, Hosting, Index | 1'500 | | |
+| Reserve 10 % | 3'750 | | |
+| **Total** | **≈ 41'000** | **Total** | **52'500** |
+
+2027 sind Pilot und ein volles Betriebsjahr gerechnet (41'000 + 52'500 = 93'500), obwohl der Nutzen erst ab Q2 zählt.
 
 - **Amortisation:** rund 2 Monate nach Rollout-Start (CHF 93'500 ÷ CHF 43'750 pro Monat).
 - **Break-even:** 2,5 % des Potenzials decken den Betrieb (CHF 52'500 ÷ CHF 2,1 Mio.).
