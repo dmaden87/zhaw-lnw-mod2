@@ -66,6 +66,23 @@ Die freigesetzte Zeit über drei Jahre beträgt brutto ≈ 14'400 Std. (3'937,5 
 
 2027 sind Pilot und ein volles Betriebsjahr gerechnet (41'000 + 52'500 = 93'500), obwohl der Nutzen erst ab Q2 zählt.
 
+**Tokens im Betrieb (Schätzung, Stand 03.12.2026):** Die Tokenkosten stecken in der Zeile «Sprachmodell, Hosting, Index» (CHF 15'000 pro Jahr).
+
+| Grösse | Annahme | Wert pro Jahr |
+| --- | --- | ---: |
+| Fragen | 400 Personen × 5 pro Woche × 45 Wochen | 90'000 |
+| Modellaufrufe | 3 pro Frage (Instant, Basic, Full parallel) | 270'000 |
+| Input-Tokens | 3 × 5'000 pro Frage (Regeln, Quellen, Frage) | 1,35 Mia. |
+| Output-Tokens | 2'000 pro Frage | 180 Mio. |
+| Kosten kleines Modell | GPT-5.4 mini, USD 0.75 / 4.50 pro Mio. Tokens, +10 % für regionale Verarbeitung | ≈ USD 2'000 |
+| Kosten grosses Modell | GPT-5.4, USD 2.50 / 15.00 pro Mio. Tokens, +10 % | ≈ USD 6'700 |
+
+Quelle Preise: OpenAI-Listenpreise ([GPT-5.4 mini](https://developers.openai.com/api/docs/models/gpt-5.4-mini), [Preisübersicht](https://openai.com/api/pricing/)); Azure-Datenzone vor dem Pilot im Azure-Preisrechner bestätigen. Der grössere Teil der Zeile sind Suchindex und Hosting, die unabhängig von der Nutzung laufen.
+
+**Kostensteuerung:** Limit pro Person (im PoC umgesetzt), Budget-Alarm in Azure, kleines Modell für Instant und Basic, Zwischenspeicher für den Systemprompt, Kosten pro Frage im monatlichen Qualitätsbericht; notfalls Full erst auf Klick.
+
+**Vergleich Copilot-Agent:** Lizenz statt Tokens, Listenpreis USD 30 pro Person und Monat; bei 400 Personen ≈ USD 144'000 pro Jahr, sofern die Bank die Lizenzen nicht ohnehin hat. Der Kostenvergleich gehört in den Pilot.
+
 - **Amortisation:** rund 2 Monate nach Rollout-Start (CHF 93'500 ÷ CHF 43'750 pro Monat).
 - **Break-even:** 2,5 % des Potenzials decken den Betrieb (CHF 52'500 ÷ CHF 2,1 Mio.).
 - **Sensitivität:** Sind nur 10 % wirksam, bleibt ein Plus von CHF 157'500 pro Jahr (CHF 210'000 − CHF 52'500).
